@@ -1,5 +1,10 @@
 # Changelog Horloge D-pad
 
+## 1.0.3 (23 décembre 2026)
+Application déclarée déplaçable sur carte SD (`android:installLocation="auto"`) :
+installation interne par défaut, déplacement manuel possible via
+Réglages > Applications > Stockage. Aucun autre changement.
+
 ## 1.0.2 (19 décembre 2026)
 Optimisations sûres RAM/CPU/batterie, interface et touches inchangées
 (1 reporte 5 min, OK ou 2 arrête, Retour sans effet).

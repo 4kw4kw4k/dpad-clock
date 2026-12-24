@@ -27,7 +27,3 @@ arrêté sur les écrans sans contenu dynamique ; minuteur porté par une
 alarme exacte système (sonne même application fermée) ; formateurs et
 fuseaux mis en cache ; écran de sonnerie réveillé à la minute une fois
 le volume au maximum.
-
-## Licence
-
-MIT, voir `LICENSE`. Icônes PNG fournies en `.b64` (le connecteur de publication ne pousse que du texte) : décoder avec `base64 -d fichier.png.b64 > fichier.png`.
